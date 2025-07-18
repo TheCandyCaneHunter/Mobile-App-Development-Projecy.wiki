@@ -13,37 +13,4 @@ My original wireframe includes:
 After sketching my wireframe on paper, I recreated it using [Insert name of online tool used or say “Justinmind” if that’s what you used]. This gave me a clearer layout and helped with spacing, alignment, and thinking through touchpoints on the screen.
 
 Here is my sketch 
-
-+---------------------------------+
-|          Recipe Saver           |
-+---------------------------------+
-|   [ Add New Recipe ]            |
-|   [ View Saved Recipes ]        |
-|   [ Search Recipes ]            |
-+---------------------------------+
-+-----------------------------+
-|        Add New Recipe       |
-+-----------------------------+
-| Recipe Title: [__________]  |
-| Ingredients: [__________]   |
-| Instructions: [__________]  |
-| Upload Photo: [Choose File]|
-| [ Save ]                   |
-+-----------------------------+
-+-----------------------------+
-|        My Recipes           |
-+-----------------------------+
-| Spaghetti Bolognese      |
-|  Avocado Salad            |
-|  Chocolate Cake           |
-+-----------------------------+
-+-----------------------------+
-|         Search Recipes       |
-+-----------------------------+
-| Keyword: [__________]        |
-| Filter: [Category] [Time]    |
-| [ Search ]                   |
-+-----------------------------+
-
-
-
+![Wireframe](https://github.com/user-attachments/assets/16a153c8-84c6-43e3-94f6-d3f5a5bd3033)
